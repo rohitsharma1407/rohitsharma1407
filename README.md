@@ -1,45 +1,43 @@
 <div align="center">
 
-# Hi, I'm Rohit Sharma 👋
+![Hi, I'm Rohit Sharma. Building ideas into digital experiences. Based in Jaipur, India.](assets/hello.gif)
 
-### Building useful things for the web, one project at a time.
+### Developer · Builder · Curious mind
 
-📍 Jaipur, Rajasthan
+Creating useful web experiences and learning something new along the way.
 
-[![GitHub](https://img.shields.io/badge/GitHub-rohitsharma1407-181717?style=for-the-badge&logo=github)](https://github.com/rohitsharma1407)
-[![Explore my projects](https://img.shields.io/badge/Explore-My%20Projects-6366F1?style=for-the-badge&logo=github)](https://github.com/rohitsharma1407?tab=repositories)
+[![Explore my projects](https://img.shields.io/badge/EXPLORE_MY_PROJECTS-7157e8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rohitsharma1407?tab=repositories)
+[![GitHub profile](https://img.shields.io/badge/SAY_HELLO-181c32?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rohitsharma1407)
 
 </div>
 
----
+## 👋 A little about me
 
-## ✨ A little about me
+I'm Rohit, a developer from Jaipur who enjoys turning ideas into practical digital experiences. My projects span agriculture, education, tourism and playful experiments.
 
-I'm Rohit, a developer from Jaipur who enjoys building web projects and exploring new ideas. My repositories range from education and agriculture platforms to tourism experiences and small experiments.
-
-- 🛠️ I work with **JavaScript** and **TypeScript** across my projects.
-- 🌱 I enjoy learning by building and exploring open source.
-- 💡 I like turning ideas into practical digital experiences.
+🌱 **Currently exploring:** web development and open source  
+💡 **I enjoy:** building, experimenting and learning by doing  
+📍 **Based in:** Jaipur, Rajasthan
 
 ## 🚀 Featured projects
 
-| Project | What it's about |
-| --- | --- |
-| [Kisan-Unnati](https://github.com/rohitsharma1407/kishan-unati-project) | A platform connecting farmers and buyers with AI-powered services. |
-| [Exam News Portal](https://github.com/rohitsharma1407/nexto-edu-portal) | A full-stack portal for exam news, applications, results and more. |
-| [Cultural Tourism](https://github.com/rohitsharma1407/Cultural-Tourism) | A digital platform idea for eco and cultural tourism in Jharkhand. |
-| [Tic-Tac-Toe](https://github.com/rohitsharma1407/Tic-Tac-Toe) | A classic game built with JavaScript. |
+<div align="center">
+<a href="https://github.com/rohitsharma1407/kishan-unati-project"><img src="assets/kisan.png" alt="Kisan-Unnati: connecting farmers and buyers with AI-powered services" width="48%"></a>
+<a href="https://github.com/rohitsharma1407/nexto-edu-portal"><img src="assets/exam.png" alt="Exam News Portal: exam updates, applications and results" width="48%"></a>
+<a href="https://github.com/rohitsharma1407/Cultural-Tourism"><img src="assets/tourism.png" alt="Cultural Tourism: eco and cultural tourism in Jharkhand" width="48%"></a>
+<a href="https://github.com/rohitsharma1407/Tic-Tac-Toe"><img src="assets/game.png" alt="Tic-Tac-Toe: a classic JavaScript game" width="48%"></a>
+</div>
 
 ## 🧰 Technologies in my projects
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-272342?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-272342?style=for-the-badge&logo=typescript&logoColor=61A8FF)
+![React](https://img.shields.io/badge/React-272342?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-272342?style=for-the-badge&logo=nodedotjs&logoColor=83CD29)
+![MongoDB](https://img.shields.io/badge/MongoDB-272342?style=for-the-badge&logo=mongodb&logoColor=47A248)
 
 <details>
-<summary>👀 More to explore</summary>
+<summary>✨ More to explore</summary>
 <br>
 
 - 📰 [News App](https://github.com/rohitsharma1407/news-app)
@@ -52,8 +50,7 @@ I'm Rohit, a developer from Jaipur who enjoys building web projects and explorin
 
 <div align="center">
 
-**Thanks for stopping by!** ⭐
-
+**Thanks for stopping by!** ⭐  
 Explore a project, open an issue, or say hello on [GitHub](https://github.com/rohitsharma1407).
 
 </div>
